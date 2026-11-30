@@ -1,6 +1,6 @@
-# Paws-Corner-Website
+# Art-Meuseum-Website
 ## Project Description
-Grooming, care &amp; cuddles in one place. A multi-page pet care website using HTML and CSS.
+A simple multi-page art museum website created using HTML and CSS. It includes different pages to showcase artwork, exhibitions, and museum information.
 ## Technologies Used
 - HTML
 - CSS
