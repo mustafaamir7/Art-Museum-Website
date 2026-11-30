@@ -1,4 +1,4 @@
-# Art-Meuseum-Website
+# Art-Museum-Website
 ## Project Description
 A simple multi-page art museum website created using HTML and CSS. It includes different pages to showcase artwork, exhibitions, and museum information.
 ## Technologies Used
