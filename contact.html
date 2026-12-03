@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Art Museum</title>
+    <!-- Link external CSS file for colors and layout -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header: Logo and navigation links -->
+    <header>
+        <h1>ART <span>MUSEUM</span></h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="exhibits.html">Exhibits</a>
+            <a href="about.html">About</a>
+            <!-- "active" highlights the current page in CSS -->
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page heading -->
+        <section id="page-title">
+            <h2>Contact us</h2>
+        </section>
+
+        <!-- Two-column layout: Contact info on left, form on right -->
+        <section class="contact-container">
+
+            <!-- Left Column: Museum details and map -->
+            <div class="contact-column">
+                <h3>Visit or call</h3>
+                <p><strong>Address:</strong> 12 Canal Road, Faisalabad, Pakistan</p>
+                <p><strong>Phone:</strong> +92 41 1234567</p>
+                <p><strong>Email:</strong> info@artmuseum.com</p>
+                <p><strong>Hours:</strong> Tuesday to Sunday, 10 AM to 6 PM</p>
+
+                <!-- Embedded Google Map of Faisalabad -->
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d108935.93922909446!2d73.01256235!3d31.423759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x392242a895a55ca9%3A0xdec58f88932671c6!2sFaisalabad%2C%20Punjab%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000"
+                    width="100%"
+                    height="210"
+                    title="Art Museum Location Map">
+                </iframe>
+            </div>
+
+            <!-- Right Column: Contact form -->
+            <div class="contact-column">
+                <h3>Send a message</h3>
+                <form>
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" type="text" placeholder="Your name" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" type="email" placeholder="you@example.com" required>
+
+                    <label for="topic">Topic</label>
+                    <select id="topic">
+                        <option>Tickets</option>
+                        <option>Guided Tours</option>
+                        <option>Exhibitions</option>
+                        <option>General Inquiry</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" placeholder="How can we help?" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Art Museum. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
